@@ -107,7 +107,34 @@ const UNITS=[
 {id:'shapes',t:'Shapes',v:'nswLKQ8DZII',ic:'🔺',q:'What shape is it?',a:"It's {a} {w}.",w:[['triangle','svg:triangle'],['circle','svg:circle'],['diamond','svg:diamond'],['oval','svg:oval'],['rectangle','svg:rectangle'],['heart','svg:heart'],['square','svg:square'],['star','svg:star']]},
 {id:'fruit',t:'Fruit Market',v:'dwwyRqRuAQU',ic:'🍎',q:"What's this?",a:"It's {a} {w}.",w:[['apple','🍎'],['orange','🍊'],['pineapple','🍍'],['banana','🍌'],['lemon','🍋'],['cherry','🍒'],['strawberry','🍓'],['watermelon','🍉'],['peach','🍑'],['grapes','🍇',"They're grapes."],['pear','🍐'],['kiwi fruit','🥝']]}
 ];
-const SKILL={lp:'Escuchar',ls:'Escuchar',pw:'Vocabulario',mp:'Vocabulario',qa:'Oraciones',bs:'Oraciones',dl:'Diálogos',sp:'Hablar'};
+const ES={
+disco:{'stand up':['ponte de pie','¡Ponte de pie!'],'sit down':['siéntate','¡Siéntate!'],'hands up':['manos arriba','¡Manos arriba!'],clap:['aplaude','¡Aplaude!'],cheer:['celebra','¡Celebra!'],bow:['haz una reverencia','¡Haz una reverencia!'],shake:['sacúdete','¡Sacúdete!']},
+feel:{happy:['feliz','Estoy feliz.'],sad:['triste','Estoy triste.'],hungry:['con hambre','Tengo hambre.'],tired:['cansado','Estoy cansado.'],cold:['con frío','Tengo frío.'],great:['genial','Estoy genial.'],good:['bien','Estoy bien.'],OK:['más o menos','Estoy más o menos.']},
+hero:{jump:['saltar','Puedo saltar.'],run:['correr','Puedo correr.'],hide:['esconderme','Puedo esconderme.'],cook:['cocinar','Puedo cocinar.'],stretch:['estirarme','Puedo estirarme.'],climb:['escalar','Puedo escalar.'],swim:['nadar','Puedo nadar.'],fly:['volar','Puedo volar.']},
+lr:{left:['izquierda','¡Ve a la izquierda!'],right:['derecha','¡Ve a la derecha!'],forward:['adelante','¡Ve hacia adelante!'],back:['atrás','¡Ve hacia atrás!'],stop:['para','¡Para!'],spin:['gira','¡Gira!'],jump:['salta','¡Salta!']},
+pron:{I:['yo','Yo estoy feliz.'],you:['tú','Tú estás feliz.'],he:['él','Él está feliz.'],she:['ella','Ella está feliz.'],we:['nosotros','Nosotros estamos felices.']},
+num12:{one:['uno'],two:['dos'],three:['tres'],four:['cuatro'],five:['cinco'],six:['seis'],seven:['siete'],eight:['ocho'],nine:['nueve'],ten:['diez'],eleven:['once'],twelve:['doce']},
+age:{three:['tres','Tengo tres años.'],four:['cuatro','Tengo cuatro años.'],five:['cinco','Tengo cinco años.'],six:['seis','Tengo seis años.'],seven:['siete','Tengo siete años.'],eight:['ocho','Tengo ocho años.'],nine:['nueve','Tengo nueve años.'],ten:['diez','Tengo diez años.']},
+weather:{sunny:['soleado','Está soleado.'],rainy:['lluvioso','Está lluvioso.'],cloudy:['nublado','Está nublado.'],windy:['con viento','Hace viento.'],snowy:['con nieve','Está nevando.'],hot:['caluroso','Hace calor.']},
+food:{pizza:['pizza','Me gusta la pizza.'],'ice cream':['helado','Me gusta el helado.'],cake:['torta','Me gusta la torta.'],chocolate:['chocolate','Me gusta el chocolate.'],hamburgers:['hamburguesas','Me gustan las hamburguesas.'],spaghetti:['espaguetis','Me gustan los espaguetis.'],bread:['pan','Me gusta el pan.'],rice:['arroz','Me gusta el arroz.']},
+animals:{dogs:['perros','Me gustan los perros.'],cats:['gatos','Me gustan los gatos.'],elephants:['elefantes','Me gustan los elefantes.'],monkeys:['monos','Me gustan los monos.'],lions:['leones','Me gustan los leones.'],tigers:['tigres','Me gustan los tigres.'],pandas:['pandas','Me gustan los pandas.'],penguins:['pingüinos','Me gustan los pingüinos.']},
+veg:{onions:['cebollas','Me gustan las cebollas.'],peas:['guisantes','Me gustan los guisantes.'],carrots:['zanahorias','Me gustan las zanahorias.'],beans:['caraotas','Me gustan las caraotas.'],mushrooms:['champiñones','Me gustan los champiñones.'],potatoes:['papas','Me gustan las papas.'],pumpkin:['auyama','Me gusta la auyama.'],tomatoes:['tomates','Me gustan los tomates.']},
+ilike:{rabbits:['conejos','Me gustan los conejos.'],bears:['osos','Me gustan los osos.'],frogs:['ranas','Me gustan las ranas.'],birds:['pájaros','Me gustan los pájaros.'],snakes:['serpientes','Me gustan las serpientes.'],pigs:['cerdos','Me gustan los cerdos.'],cows:['vacas','Me gustan las vacas.'],horses:['caballos','Me gustan los caballos.']},
+pets:{hamster:['hámster','Tengo un hámster.'],rabbit:['conejo','Tengo un conejo.'],turtle:['tortuga','Tengo una tortuga.'],goldfish:['pez dorado','Tengo un pez dorado.'],lion:['león','Tengo un león.'],lizard:['lagartija','Tengo una lagartija.'],horse:['caballo','Tengo un caballo.'],gorilla:['gorila','Tengo un gorila.']},
+family:{mom:['mamá','Esta es mi mamá.'],dad:['papá','Este es mi papá.'],brother:['hermano','Este es mi hermano.'],sister:['hermana','Esta es mi hermana.'],grandma:['abuela','Esta es mi abuela.'],grandpa:['abuelo','Este es mi abuelo.'],baby:['bebé','Este es mi bebé.']},
+sea:{whale:['ballena','Puedo ver una ballena.'],squid:['calamar','Puedo ver un calamar.'],jellyfish:['medusa','Puedo ver una medusa.'],crab:['cangrejo','Puedo ver un cangrejo.'],dolphin:['delfín','Puedo ver un delfín.'],shark:['tiburón','Puedo ver un tiburón.'],octopus:['pulpo','Puedo ver un pulpo.'],starfish:['estrella de mar','Puedo ver una estrella de mar.']},
+face:{nose:['nariz','Dibuja la nariz.'],mouth:['boca','Dibuja la boca.'],eyes:['ojos','Dibuja los ojos.'],ears:['orejas','Dibuja las orejas.'],tongue:['lengua','Dibuja la lengua.'],hair:['cabello','Dibuja el cabello.'],eyebrows:['cejas','Dibuja las cejas.']},
+doctor:{head:['cabeza','Me duele la cabeza.'],arm:['brazo','Me duele el brazo.'],leg:['pierna','Me duele la pierna.'],stomach:['estómago','Me duele el estómago.'],hand:['mano','Me duele la mano.'],foot:['pie','Me duele el pie.'],tooth:['diente','Me duele el diente.']},
+siblings:{'one brother':['un hermano','Tengo un hermano.'],'two brothers':['dos hermanos','Tengo dos hermanos.'],'three brothers':['tres hermanos','Tengo tres hermanos.'],'one sister':['una hermana','Tengo una hermana.'],'two sisters':['dos hermanas','Tengo dos hermanas.'],'three sisters':['tres hermanas','Tengo tres hermanas.']},
+clothes:{hat:['sombrero','Es un sombrero.'],'T-shirt':['franela','Es una franela.'],shoes:['zapatos','Son zapatos.'],shorts:['shorts','Son shorts.'],bucket:['tobo','Es un tobo.'],'fishing rod':['caña de pescar','Es una caña de pescar.'],shades:['lentes de sol','Son lentes de sol.'],sunscreen:['protector solar','Es protector solar.']},
+num20:{thirteen:['trece'],fourteen:['catorce'],fifteen:['quince'],sixteen:['dieciséis'],seventeen:['diecisiete'],eighteen:['dieciocho'],nineteen:['diecinueve'],twenty:['veinte']},
+shapes:{triangle:['triángulo','Es un triángulo.'],circle:['círculo','Es un círculo.'],diamond:['rombo','Es un rombo.'],oval:['óvalo','Es un óvalo.'],rectangle:['rectángulo','Es un rectángulo.'],heart:['corazón','Es un corazón.'],square:['cuadrado','Es un cuadrado.'],star:['estrella','Es una estrella.']},
+fruit:{apple:['manzana','Es una manzana.'],orange:['naranja','Es una naranja.'],pineapple:['piña','Es una piña.'],banana:['cambur','Es un cambur.'],lemon:['limón','Es un limón.'],cherry:['cereza','Es una cereza.'],strawberry:['fresa','Es una fresa.'],watermelon:['patilla','Es una patilla.'],peach:['durazno','Es un durazno.'],grapes:['uvas','Son uvas.'],pear:['pera','Es una pera.'],'kiwi fruit':['kiwi','Es un kiwi.']},
+thanks:{_:[['Gracias.','Thank you.'],['De nada.',"You're welcome."],['Adiós. ¡Nos vemos!','Goodbye! See you!']]},
+sorry:{_:[['Lo siento.',"I'm sorry."],['Está bien.',"It's OK."],['Con permiso.','Excuse me.']]},
+name:{_:[['Hola.','Hello.'],['Mucho gusto.','Nice to meet you.'],['Me llamo Sam.','My name is Sam.']]}
+};
+const SKILL={tw:'Traducción',te:'Traducción',ts:'Traducción',sx:'Traducción',lp:'Escuchar',ls:'Escuchar',pw:'Vocabulario',mp:'Vocabulario',qa:'Oraciones',bs:'Oraciones',dl:'Diálogos',sp:'Hablar'};
 const PRAISE=['¡Excelente!','¡Muy bien!','¡Genial!','¡Súper!','Great job!','Awesome!'];
 /* ================= HELPERS ================= */
 const $=s=>document.querySelector(s),app=$('#app'),foot=$('#foot');
@@ -125,17 +152,34 @@ const norm=s=>s.toLowerCase().replace(/[^a-z0-9' ]/g,'').replace(/\s+/g,' ').tri
 let VOICE=null;function loadVoice(){const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]US/i.test(v.lang));const pref=['Samantha','Google US English','Microsoft Aria','Microsoft Jenny','Microsoft Zira','Alex'];VOICE=pref.map(n=>vs.find(v=>v.name.includes(n))).find(Boolean)||vs[0]||null}
 if('speechSynthesis' in window){loadVoice();speechSynthesis.onvoiceschanged=loadVoice}
 const clips={};let CUR=null;const slug=s=>s.toLowerCase().replace(/'/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+let VES=null;function loadEs(){const vs=speechSynthesis.getVoices().filter(v=>/^es/i.test(v.lang));VES=vs.find(v=>/es[-_](US|MX|419|VE|CO)/i.test(v.lang))||vs[0]||null}
+if('speechSynthesis' in window){loadEs();speechSynthesis.addEventListener('voiceschanged',loadEs)}
+function sayEs(t){if(!t||!('speechSynthesis' in window))return;if(CUR)CUR.pause();speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='es-US';if(VES)u.voice=VES;u.rate=.95;speechSynthesis.speak(u)}
 function say(t,slow){if(!t)return;const c=clips[slug(t)];if(c){hush();if(CUR)CUR.pause();CUR=new Audio(c);CUR.playbackRate=slow?.7:1;CUR.play().catch(()=>{});return}if(!('speechSynthesis' in window))return;if(CUR)CUR.pause();speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';if(VOICE)u.voice=VOICE;u.rate=slow?.6:.88;speechSynthesis.speak(u)}
 let AC;function beep(ok){try{AC=AC||new (window.AudioContext||window.webkitAudioContext)();const notes=ok?[660,880]:[300,220];notes.forEach((f,i)=>{const o=AC.createOscillator(),g=AC.createGain();o.frequency.value=f;o.type=ok?'triangle':'sawtooth';g.gain.setValueAtTime(.12,AC.currentTime+i*.12);g.gain.exponentialRampToValueAtTime(.001,AC.currentTime+i*.12+.25);o.connect(g).connect(AC.destination);o.start(AC.currentTime+i*.12);o.stop(AC.currentTime+i*.12+.3)})}catch(e){}}
 function hush(){if(window.speechSynthesis)speechSynthesis.cancel()}
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 /* storage */
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('gsq_'+k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem('gsq_'+k,JSON.stringify(v))}catch(e){}}};
-let S=store.get('settings',{name:'',level:'small',per:3,songs:UNITS.map(u=>u.id)});
+let S=store.get('settings',{name:'',level:'small',per:3,songs:UNITS.map(u=>u.id)});S.mode=S.mode||'mix';
 /* ================= QUESTION GENERATION ================= */
 let USED={};function pickW(u){let c=u.w.filter(x=>!(USED[u.id]||[]).includes(x[0]));if(!c.length){USED[u.id]=[];c=u.w}const w=pick(c);(USED[u.id]=USED[u.id]||[]).push(w[0]);return w}
 function distract(u,wd,n){return sh(u.w.filter(x=>x[0]!==wd[0])).slice(0,n)}
-function make(type,u){
+function makeTr(type,u){const r=S.level==='read';const E=ES[u.id];
+ if(E._){const pairs=E._;const k=Math.random()*pairs.length|0;const pr=pairs[k];
+  if(type==='te'){const o=sh(pairs.map((x,i)=>i));return{type:'tr',u,skill:'Traducción',ask:'¿Qué significa en español?',big:pr[1],bigLang:'en',opts:o.map(i=>pairs[i][0]),optLang:'es',ans:o.indexOf(k),audio:false}}
+  if(type==='sx')return{type:'sp',u,skill:'Traducción',pic:'',say:null,esSay:'Di en inglés: '+pr[0],es:'Di en inglés: «'+pr[0]+'»',key:[norm(pr[1]).split(' ').pop()],model:pr[1]};
+  const o=sh(pairs.map((x,i)=>i));return{type:'tr',u,skill:'Traducción',ask:'¿Cómo se dice en inglés?',big:pr[0],bigLang:'es',opts:o.map(i=>pairs[i][1]),optLang:'en',ans:o.indexOf(k),audio:!r}}
+ const wd=pickW(u),e=E[wd[0]],sent=!u.num&&e[1];
+ if(type==='tw'||(type==='ts'&&!sent)){const o=sh([wd,...distract(u,wd,r?3:2)]);return{type:'tr',u,skill:'Traducción',ask:'¿Cómo se dice en inglés?',big:e[0],bigLang:'es',opts:o.map(x=>x[0]),optLang:'en',ans:o.indexOf(wd),audio:!r}}
+ if(type==='ts'){if(r){const ans=sentence(u,wd).replace(/[.!?]$/,'');return{type:'bs',u,skill:'Traducción',pic:'',say:null,esText:e[1],ans,extra:sh(distract(u,wd,2).map(x=>x[0].split(' ')[0])).slice(0,2)}}
+  const o=sh([wd,...distract(u,wd,2)]);return{type:'tr',u,skill:'Traducción',ask:'¿Cómo se dice en inglés?',big:e[1],bigLang:'es',opts:o.map(x=>sentence(u,x)),optLang:'en',ans:o.indexOf(wd),audio:true}}
+ if(type==='te'){const o=sh([wd,...distract(u,wd,2)]);const en=sent?sentence(u,wd):wd[0];return{type:'tr',u,skill:'Traducción',ask:'¿Qué significa en español?',big:en,bigLang:'en',opts:o.map(x=>sent?E[x[0]][1]:E[x[0]][0]),optLang:'es',ans:o.indexOf(wd),audio:false}}
+ if(type==='sx'){const tx=sent?e[1]:e[0];return{type:'sp',u,skill:'Traducción',pic:'',say:null,esSay:'Di en inglés: '+tx,es:'Di en inglés: «'+tx+'»',key:[wd[0].split(' ').pop().toLowerCase().replace(/s$/,'')],model:sent?sentence(u,wd):wd[0]}}
+}
+function make(type,u){const q=make0(type,u);if(q)q.gt=type;return q}
+function make0(type,u){
+ if(['tw','ts','te','sx'].includes(type))return makeTr(type,u);
  const readers=S.level==='read';
  if(u.dlg||(type==='dl'&&u.xdl)){ // dialogue-based units or extra dialogue items
   if(type==='sp'&&u.sp){const s=pick(u.sp);return{type:'sp',u,pic:s.pic,say:s.say,es:s.es,key:s.key,model:null}}
@@ -150,7 +194,8 @@ function make(type,u){
  if(type==='mp'){const ws=sh(u.w).slice(0,4);return{type,u,pairs:ws}}
  if(type==='sp'){const model=u.num?wd[0]:sentence(u,wd);return{type,u,pic:wd[1],say:u.q,key:[wd[0].split(' ').pop().toLowerCase().replace(/s$/,'')],model}}
 }
-function typesFor(u){const r=S.level==='read';
+function typesFor(u){const base=typesBase(u);if(!ES[u.id])return base;const r=S.level==='read';const tr=ES[u.id]._?(r?['tw','te','sx']:['tw','sx']):(u.num?(r?['tw','te','sx']:['tw','sx']):(r?['tw','ts','te','sx']:['tw','ts','sx']));if(S.mode==='trad')return tr;const m=base.slice();m.splice(1,0,tr[0]);m.push(...tr.slice(1));return m}
+function typesBase(u){const r=S.level==='read';
  if(u.dlg)return r?['dl','dl','bs','sp']:['dl','dl','sp'];
  let t=r?['lp','pw','qa','bs','mp','sp','ls']:['lp','ls','lp','sp'];
  if(u.num)t=r?['lp','pw','mp','sp','lp']:['lp','lp','sp'];
@@ -159,7 +204,7 @@ function typesFor(u){const r=S.level==='read';
  return t}
 function buildTest(ids,per){USED={};let qs=[];ids.forEach(id=>{const u=UNITS.find(x=>x.id===id);const ts=typesFor(u);
  // always include one listening and one speaking per song, fill the rest
- const must=[ts[0],'sp'],rest=sh(ts.filter(t=>t!==ts[0]&&t!=='sp'));const chosen=must.concat(rest).slice(0,per);if(per>chosen.length)while(chosen.length<per)chosen.push(ts[0]);
+ const spk=ts.includes('sp')?'sp':'sx';const must=[ts[0],spk],rest=sh(ts.filter(t=>t!==ts[0]&&t!==spk));const chosen=must.concat(rest).slice(0,per);if(per>chosen.length)while(chosen.length<per)chosen.push(ts[0]);
  sh(chosen).forEach(t=>qs.push(make(t,u)))});
  // interleave songs a bit so it feels varied but grouped
  return qs}
@@ -170,14 +215,15 @@ function home(){hush();foot.innerHTML='';
  app.innerHTML=`<div class="card"><h1>¡Hola! 👋</h1><p class="muted">Preguntas estilo Duolingo basadas en las ${UNITS.length} canciones de Genki English. El audio en inglés americano lo lee la voz del dispositivo.</p>
  <label class="f">Nombre del alumno</label><input type="text" id="nm" value="${esc(S.name)}" placeholder="Ej.: Valentina">
  <label class="f">Nivel</label><select id="lv"><option value="small">Pequeños (3-6 años): escuchar, tocar imágenes y hablar</option><option value="read">Lectores (7+ años): también leer y construir oraciones</option></select>
+ <label class="f">Tipo de preguntas</label><select id="md"><option value="mix">Mixtas: imágenes, audio, oraciones y traducción</option><option value="trad">Solo traducción: español → inglés (y al revés)</option></select>
  <div class="row"><button class="btn green big" id="goTest">📝 Evaluación</button><button class="btn ghost big" id="goMap">🗺️ Ruta de canciones (práctica)</button></div></div>
  <div class="card"><h2>Canciones de la evaluación</h2><p class="muted">Marca solo las canciones que el alumno ya trabajó.</p>
  <div class="row" style="justify-content:flex-start"><button class="btn ghost" id="all">Todas</button><button class="btn ghost" id="none">Ninguna</button>
  <label style="font-weight:700">Preguntas por canción <select id="per" style="width:auto;margin:0 0 0 6px">${[2,3,4,5].map(n=>`<option ${n==S.per?'selected':''}>${n}</option>`).join('')}</select></label></div>
  <div class="songs">${UNITS.map(u=>`<label><input type="checkbox" value="${u.id}" ${S.songs.includes(u.id)?'checked':''}> ${emo(u.ic)} ${esc(u.t)}</label>`).join('')}</div><p class="muted" id="cnt"></p></div>
  ${hist.length?`<div class="card"><h2>Historial en este dispositivo</h2><table><tr><th>Fecha</th><th>Alumno</th><th>Tipo</th><th>Puntaje</th></tr>${hist.slice(-12).reverse().map((h,i)=>`<tr><td>${esc(h.date)}</td><td>${esc(h.name)}</td><td>${esc(h.kind)}</td><td><b>${h.pct}%</b> <a href="#" data-h="${hist.length-1-i}">ver informe</a></td></tr>`).join('')}</table><p class="noprint"><button class="btn ghost" id="clr">Borrar historial</button></p></div>`:''}`;
- $('#lv').value=S.level;
- const save=()=>{S.name=$('#nm').value.trim();S.level=$('#lv').value;S.per=+$('#per').value;S.songs=[...document.querySelectorAll('.songs input:checked')].map(i=>i.value);store.set('settings',S);$('#cnt').textContent=`${S.songs.length} canciones × ${S.per} = ${S.songs.length*S.per} preguntas (≈ ${Math.round(S.songs.length*S.per*.4)} min)`};
+ $('#lv').value=S.level;$('#md').value=S.mode;
+ const save=()=>{S.name=$('#nm').value.trim();S.level=$('#lv').value;S.mode=$('#md').value;S.per=+$('#per').value;S.songs=[...document.querySelectorAll('.songs input:checked')].map(i=>i.value);store.set('settings',S);$('#cnt').textContent=`${S.songs.length} canciones × ${S.per} = ${S.songs.length*S.per} preguntas (≈ ${Math.round(S.songs.length*S.per*.4)} min)`};
  app.oninput=save;app.onchange=save;save();
  $('#all').onclick=()=>{document.querySelectorAll('.songs input').forEach(i=>i.checked=true);save()};
  $('#none').onclick=()=>{document.querySelectorAll('.songs input').forEach(i=>i.checked=false);save()};
@@ -213,16 +259,20 @@ function setFoot(){foot.innerHTML=`<div class="foot"><button class="btn ghost" i
 function enable(on){const b=$('#chk');if(b)b.disabled=!on}
 function speakerRow(t,label){if(!t)return'';return `<div class="row" style="justify-content:flex-start"><button class="btn spk" data-say="0">${emo('🔊')}</button><button class="btn ghost spk small" data-say="1" title="Lento">${emo('🐢')}</button>${label?`<span class="qtext">${esc(t)}</span>`:''}</div>`}
 function wireSpeak(root,t){root.querySelectorAll('[data-say]').forEach(b=>b.onclick=()=>say(t,b.dataset.say==='1'));if(t)setTimeout(()=>say(t),350)}
-function selectable(root,onSel){root.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(R.answered)return;root.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');R.sel=+o.dataset.i;if(o.dataset.t)say(o.dataset.t);onSel&&onSel();enable(true)})}
+function selectable(root,onSel){root.querySelectorAll('.opt').forEach(o=>o.onclick=()=>{if(R.answered)return;root.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');R.sel=+o.dataset.i;if(o.dataset.t)(o.dataset.l==='es'?sayEs:say)(o.dataset.t);onSel&&onSel();enable(true)})}
 const RENDER={
+ tr(q,el){const isEs=q.bigLang==='es';el.innerHTML=`<div class="ask">${q.ask}</div><div class="row" style="justify-content:flex-start"><button class="btn ${isEs?'yellow':''} spk small" id="bigSay">${emo('🔊')}</button><span class="qtext" style="font-size:30px">${esc(q.big)}</span></div>`+
+  (q.audio?`<p class="muted center">Toca cada botón para oír la opción en inglés.</p><div class="aud">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}">${emo('🔊')}</div>`).join('')}</div>`
+   :`<div class="list" style="margin-top:14px">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}" data-l="${q.optLang}">${esc(w)}</div>`).join('')}</div>`);
+  const play=()=>isEs?sayEs(q.big):say(q.big);$('#bigSay').onclick=play;setTimeout(play,350);selectable(el)},
  lp(q,el){el.innerHTML=`<div class="ask">${q.type==='ls'?'Escucha la oración y toca la imagen':'Escucha y toca la imagen correcta'}</div>${speakerRow(q.say)}<div class="grid" style="margin-top:14px">${q.opts.map((p,i)=>`<div class="opt" data-i="${i}"><span class="e">${picHTML(p)}</span></div>`).join('')}</div>`;wireSpeak(el,q.say);selectable(el)},
  ls(q,el){RENDER.lp(q,el)},
  pw(q,el){el.innerHTML=`<div class="ask">¿Cómo se dice en inglés?</div><div class="pic pop">${picHTML(q.pic)}</div><div class="grid">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}">${esc(w)}</div>`).join('')}</div>`;selectable(el)},
  qa(q,el){el.innerHTML=`<div class="ask">Elige la respuesta correcta</div>${speakerRow(q.say,1)}<div class="pic pop">${picHTML(q.pic)}</div><div class="list">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}">${esc(w)}</div>`).join('')}</div>`;wireSpeak(el,q.say);selectable(el)},
  dl(q,el){el.innerHTML=`<div class="ask">${esc(q.es)}</div>${q.say?speakerRow(q.say,S.level==='read'):''}<div class="pic pop" style="font-size:90px">${emo(q.sit)}</div><p class="muted center">${S.level==='read'?'Toca una respuesta para oírla.':'Toca cada botón para oír la respuesta y elige la correcta.'}</p>${S.level==='read'?`<div class="list">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}">${emo('🔊')} ${esc(w)}</div>`).join('')}</div>`:`<div class="aud">${q.opts.map((w,i)=>`<div class="opt" data-i="${i}" data-t="${esc(w)}" aria-label="Escuchar opción">${emo('🔊')}</div>`).join('')}</div>`}`;if(q.say)wireSpeak(el,q.say);selectable(el)},
  bs(q,el){const words=q.ans.split(' ');q.bank=sh(words.concat(q.extra||[]));q.built=[];
-  el.innerHTML=`<div class="ask">Construye la respuesta</div>${q.say?speakerRow(q.say,1):''}<div class="pic pop" style="font-size:90px">${picHTML(q.pic)}</div><div class="answer" id="ansA"></div><div class="tiles" id="bank"></div>`;
-  if(q.say)wireSpeak(el,q.say);
+  el.innerHTML=`<div class="ask">${q.esText?'Traduce al inglés':'Construye la respuesta'}</div>${q.say?speakerRow(q.say,1):''}${q.esText?`<div class="row" style="justify-content:flex-start"><button class="btn yellow spk small" id="esS">${emo('🔊')}</button><span class="qtext" style="font-size:26px">${esc(q.esText)}</span></div>`:`<div class="pic pop" style="font-size:90px">${picHTML(q.pic)}</div>`}<div class="answer" id="ansA"></div><div class="tiles" id="bank"></div>`;
+  if(q.say)wireSpeak(el,q.say);if(q.esText){$('#esS').onclick=()=>sayEs(q.esText);setTimeout(()=>sayEs(q.esText),350)}
   const draw=()=>{$('#ansA').innerHTML=q.built.map((bi,k)=>`<span class="tile" data-k="${k}">${esc(q.bank[bi])}</span>`).join('');$('#bank').innerHTML=q.bank.map((w,i)=>`<span class="tile ${q.built.includes(i)?'used':''}" data-b="${i}">${esc(w)}</span>`).join('');
    el.querySelectorAll('[data-b]').forEach(t=>t.onclick=()=>{if(R.answered)return;const i=+t.dataset.b;if(q.built.includes(i))return;q.built.push(i);say(q.bank[i]);draw()});
    el.querySelectorAll('[data-k]').forEach(t=>t.onclick=()=>{if(R.answered)return;q.built.splice(+t.dataset.k,1);draw()});enable(q.built.length>0)};draw()},
@@ -231,10 +281,10 @@ const RENDER={
   el.querySelectorAll('[data-l]').forEach(o=>o.onclick=()=>{el.querySelectorAll('[data-l]').forEach(x=>x.classList.remove('sel'));o.classList.add('sel');q.left=o;say(o.dataset.l)});
   el.querySelectorAll('[data-r]').forEach(o=>o.onclick=()=>{if(!q.left)return;if(q.left.dataset.l===o.dataset.r){[q.left,o].forEach(x=>{x.classList.remove('sel');x.classList.add('ok');setTimeout(()=>x.classList.add('done'),250)});q.left=null;q.done++;beep(true);if(q.done===q.pairs.length){R.sel=q.miss<=1?1:0;enable(true);check()}}else{q.miss++;const l=q.left;[l,o].forEach(x=>x.classList.add('bad'));setTimeout(()=>[l,o].forEach(x=>x.classList.remove('bad')),450)}})},
  sp(q,el){q.result=null;
-  el.innerHTML=`<div class="ask">${q.es?esc(q.es):'Responde en inglés en voz alta'}</div>${q.say?speakerRow(q.say,S.level==='read'):''}<div class="pic pop">${picHTML(q.pic)}</div>
+  el.innerHTML=`<div class="ask">${q.es?esc(q.es):'Responde en inglés en voz alta'}</div>${q.say?speakerRow(q.say,S.level==='read'):''}${q.pic?`<div class="pic pop">${picHTML(q.pic)}</div>`:`<div class="row"><button class="btn yellow spk small" id="esS">${emo('🔊')}</button></div>`}
   <div class="row">${SR?`<button class="btn yellow" id="mic" style="font-size:24px">🎤 Hablar</button>`:''}</div><p class="center" id="heard"></p>
   <div class="teacher"><b>Profesor:</b> ${q.model?`respuesta modelo: <b>${esc(q.model)}</b> <button class="btn ghost" style="padding:6px 12px" id="mdl">🔊</button>`:''}<div class="row"><button class="btn green" id="tOk">✓ Lo dijo bien</button><button class="btn red" id="tNo">✗ No lo dijo</button></div></div>`;
-  if(q.say)wireSpeak(el,q.say);const m=$('#mdl');if(m)m.onclick=()=>say(q.model);
+  if(q.say)wireSpeak(el,q.say);if(q.esSay){$('#esS').onclick=()=>sayEs(q.esSay);setTimeout(()=>sayEs(q.esSay),350)}const m=$('#mdl');if(m)m.onclick=()=>say(q.model);
   $('#tOk').onclick=()=>{R.sel=1;check()};$('#tNo').onclick=()=>{R.sel=0;check()};
   const mic=$('#mic');if(mic)mic.onclick=()=>{try{const r=new SR();r.lang='en-US';r.maxAlternatives=5;r.interimResults=false;mic.textContent='👂 Escuchando...';mic.disabled=true;
    r.onresult=e=>{const alts=[...e.results[0]].map(a=>norm(a.transcript));const hit=alts.some(a=>q.key.some(k=>new RegExp('\\b'+norm(k)+'(s|es)?\\b').test(a)));$('#heard').innerHTML=`Escuché: “<b>${esc(alts[0])}</b>” ${hit?'✅':'🤔'}`;if(hit){R.sel=1;setTimeout(check,600)}else{mic.disabled=false;mic.textContent='🎤 Intentar otra vez'}};
@@ -246,14 +296,14 @@ function check(){const q=R.q;if(R.answered)return;let ok;
  else if(q.type==='mp'||q.type==='sp')ok=R.sel===1;
  else{if(R.sel==null)return;ok=R.sel===q.ans}
  grade(ok,false)}
-function correctText(q){if(q.type==='bs')return q.ans+'.';if(q.type==='qa'||q.type==='dl')return q.opts[q.ans];if(q.type==='mp')return 'Repasa estas palabras.';if(q.type==='sp')return q.model||'';return q.correct||''}
+function correctText(q){if(q.type==='bs')return q.ans+'.';if(q.type==='qa'||q.type==='dl'||q.type==='tr')return q.opts[q.ans];if(q.type==='mp')return 'Repasa estas palabras.';if(q.type==='sp')return q.model||'';return q.correct||''}
 function grade(ok,skipped){const q=R.q;R.answered=true;
- if(!q.again)R.log.push({u:q.u.id,type:q.type,ok});
- if(!ok&&!R.test&&!q.again)R.retry.push(make(q.type,q.u));
+ if(!q.again)R.log.push({u:q.u.id,type:q.type,skill:q.skill||SKILL[q.type],ok});
+ if(!ok&&!R.test&&!q.again)R.retry.push(make(q.gt||q.type,q.u));
  R.streak=ok?R.streak+1:0;R.best=Math.max(R.best,R.streak);
  document.querySelectorAll('.opt').forEach(o=>{const i=+o.dataset.i;if(o.dataset.i==null)return;if(i===q.ans)o.classList.add('ok');else if(i===R.sel&&!ok)o.classList.add('bad')});
  beep(ok);const ct=correctText(q);
- if(!ok&&ct&&q.type!=='mp')setTimeout(()=>say(ct.replace('Repasa estas palabras.','')),300);
+ if(!ok&&ct&&q.type!=='mp')setTimeout(()=>(q.type==='tr'&&q.optLang==='es'?sayEs:say)(ct),300);
  foot.innerHTML=`<div class="foot ${ok?'ok':'bad'}"><div class="msg">${ok?'✅ '+pick(PRAISE):(skipped?'⏭️ Saltada':'❌ Respuesta correcta:')}${!ok&&ct?`<small>${esc(ct)}</small>`:''}</div><button class="btn ${ok?'green':'red'}" id="cont">CONTINUAR</button></div>`;
  $('#cont').onclick=()=>{R.i++;next()};$('#cont').focus()}
 document.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=$('#cont')||(!$('#chk')?.disabled&&$('#chk'));if(c){e.preventDefault();c.click()}}});
@@ -261,8 +311,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Enter'){const c=$('#cont')||
 function finish(){foot.innerHTML='';hush();
  const L=R.log,n=L.length,c=L.filter(x=>x.ok).length,pct=n?Math.round(c/n*100):0;
  const by=(k)=>{const m={};L.forEach(x=>{const key=k(x);m[key]=m[key]||[0,0];m[key][1]++;if(x.ok)m[key][0]++});return m};
- const songs=by(x=>x.u),skills=by(x=>SKILL[x.type]);
- const rec={date:new Date().toLocaleString('es-VE',{dateStyle:'short',timeStyle:'short'}),name:S.name||'—',kind:R.kind,level:S.level,pct,c,n,best:R.best,songs,skills};
+ const songs=by(x=>x.u),skills=by(x=>x.skill||SKILL[x.type]);
+ const rec={date:new Date().toLocaleString('es-VE',{dateStyle:'short',timeStyle:'short'}),name:S.name||'—',kind:R.kind+(S.mode==='trad'?' (traducción)':''),level:S.level,pct,c,n,best:R.best,songs,skills};
  if(!R.test&&R.unit){const st=store.get('stars',{});const s=pct>=90?3:pct>=70?2:pct>=40?1:0;const k=(S.name||'?')+'|'+R.unit.id;st[k]=Math.max(st[k]||0,s);store.set('stars',st)}
  const h=store.get('history',[]);h.push(rec);store.set('history',h.slice(-200));
  report(rec,false)}
